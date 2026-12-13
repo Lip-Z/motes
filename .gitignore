@@ -1,0 +1,25 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.key/
+
+# local data
+data/
+demo.zip
+*.log
+
+# build output
+bin/
+dist/
+*.exe
+*.test
+coverage.out
+
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
